@@ -50,7 +50,7 @@ export default function CodeView() {
                 selectedWeek !== snippet.week && "border-accent/50 text-accent hover:bg-accent hover:text-accent-foreground"
               )}
             >
-              Week {snippet.week}
+              Week {snippet.week}: {snippet.title}
             </Button>
           ))}
         </div>
